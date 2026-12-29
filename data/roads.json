@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": null,
+  "areas": [
+    {
+      "id": "abucay",
+      "name": "Abucay"
+    },
+    {
+      "id": "bagac",
+      "name": "Bagac"
+    },
+    {
+      "id": "balanga-city",
+      "name": "Balanga City"
+    },
+    {
+      "id": "dinalupihan",
+      "name": "Dinalupihan"
+    },
+    {
+      "id": "hermosa",
+      "name": "Hermosa"
+    },
+    {
+      "id": "limay",
+      "name": "Limay"
+    },
+    {
+      "id": "mariveles",
+      "name": "Mariveles"
+    },
+    {
+      "id": "morong",
+      "name": "Morong"
+    },
+    {
+      "id": "orani",
+      "name": "Orani"
+    },
+    {
+      "id": "orion",
+      "name": "Orion"
+    },
+    {
+      "id": "pilar",
+      "name": "Pilar"
+    },
+    {
+      "id": "samal",
+      "name": "Samal"
+    }
+  ],
+  "routes": [
+    {
+      "id": "roman-superhighway",
+      "name": "Roman Superhighway",
+      "scope": "Dinalupihan to Mariveles corridor",
+      "areaIds": [
+        "dinalupihan",
+        "mariveles"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "bagac-mariveles-road",
+      "name": "Bagac–Mariveles Road",
+      "scope": "Bagac to Mariveles corridor",
+      "areaIds": [
+        "bagac",
+        "mariveles"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-abucay",
+      "name": "Abucay · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "abucay"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-bagac",
+      "name": "Bagac · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "bagac"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-balanga-city",
+      "name": "Balanga City · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "balanga-city"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-dinalupihan",
+      "name": "Dinalupihan · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "dinalupihan"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-hermosa",
+      "name": "Hermosa · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "hermosa"
+      ],
+      "status": "unknown",
+      "sourceUrl": null,
+      "observedAt": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-limay",
+      "name": "Limay · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "limay"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-mariveles",
+      "name": "Mariveles · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "mariveles"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-morong",
+      "name": "Morong · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "morong"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-orani",
+      "name": "Orani · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "orani"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-orion",
+      "name": "Orion · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "orion"
+      ],
+      "status": "unknown",
+      "sourceUrl": null,
+      "observedAt": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-pilar",
+      "name": "Pilar · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "pilar"
+      ],
+      "status": "unknown",
+      "sourceUrl": null,
+      "observedAt": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    },
+    {
+      "id": "local-samal",
+      "name": "Samal · local roads",
+      "scope": "Area summary; not a check of every street",
+      "areaIds": [
+        "samal"
+      ],
+      "status": "unknown",
+      "observedAt": null,
+      "sourceUrl": null,
+      "verifiedBy": null,
+      "note": "No verified current report is loaded."
+    }
+  ]
+}
