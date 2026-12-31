@@ -5,7 +5,7 @@ A mobile-first public road-report board for Bataan’s 11 municipalities and Bal
 **Project status:** MVP · **Coverage:** province-wide · **Cost to run:** free with GitHub Pages
 
 Repository: [lakbaysignal27/daan-bataan](https://github.com/lakbaysignal27/daan-bataan)  
-Expected site address after the first successful Pages deployment: [lakbaysignal27.github.io/daan-bataan](https://lakbaysignal27.github.io/daan-bataan/)
+Live site: [lakbaysignal27.github.io/daan-bataan](https://lakbaysignal27.github.io/daan-bataan/)
 
 ## What it shows
 
@@ -36,7 +36,7 @@ Then open [http://localhost:4173](http://localhost:4173).
 
 ## GitHub Pages deployment
 
-The public repository is `lakbaysignal27/daan-bataan`. The included workflow validates the data, builds `_site/` and deploys after each push to `main`. In **Settings → Pages**, choose **GitHub Actions** as the publishing source if GitHub has not enabled it automatically. Once the first run succeeds, the site should be available at the address above.
+The public repository is `lakbaysignal27/daan-bataan`. The included workflow validates and builds changes on pull requests, then deploys after each push to `main`. In **Settings → Pages**, use **GitHub Actions** as the publishing source. GitHub Actions validates the JSON before deployment; stale reports age back to **unknown** in the site.
 
 Add reviewed status records to `data/roads.json`. Any status other than `unknown` must include an HTTPS source link, observation time and moderator or agency in `verifiedBy`. The workflow does not automatically collect or verify road conditions. A moderator must check a source and update the JSON. Once deployed, `GITHUB_REPOSITORY` sets the repository link in the report dialog.
 
